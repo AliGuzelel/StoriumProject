@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "447472256726",
+    "project_id": "storiumapp-82273",
+    "storage_bucket": "storiumapp-82273.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:447472256726:android:ba99e4069d831942b9eb77",
+        "android_client_info": {
+          "package_name": "com.example.storium"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXI2f6GQcY95cF1JMTl_Ojup1gsErLuNM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
